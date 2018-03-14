@@ -1,1 +1,1 @@
-Th Micro-controller I used for this project is the Arduino Uno./Users/SamBonnell/Desktop/11224-01.jpg
+![](/Users/SamBonnell/Desktop/11224-01.jpg)The Micro-controller I used for this project is the Arduino 
