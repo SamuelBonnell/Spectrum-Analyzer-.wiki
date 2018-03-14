@@ -17,3 +17,8 @@
 > This sensor detects vibrations to the chip itself. It has a cylinder at the end of the chip that detects the frequency of all vibrations. I used this to attach to the subwoofer in order to specifically detect when their is base. Since it also senses the frequency of the vibrations, it allows for me to know how much bass is in the music and then display that through the LED lights. The more it is vibrating the more bass there is; this contributes to the total affect of the spectrum analyzer.
 
 ### OTHER PARTS
+* Wires(Male-Male & Male-Female)
+* 220 ohm resistors
+* 3 breadboards
+* LED lights
+
