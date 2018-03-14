@@ -1,4 +1,4 @@
->The Micro-controller I used for this project is the Arduino Uno.
+## Arduino Uno.
 
 ![Arduino Uno](https://github.com/SamuelBonnell/Spectrum-Analyzer-/blob/master/a000066_iso_2_1.jpg)
 
