@@ -3,6 +3,7 @@
 * The LED lights were entirely designed and setup by me. I created them as an efficient way of displaying the results from the chips.
 * I knew how to connect everything to the Arduino Uno from previous knowledge from other classes.
 * Combining the two chips to integrate together is something that I did not see anywhere on the internet, so I had to figure out how to combine the two hardwares.
+* I had to change the variable resistor on the AVR PIC modules in order to get them to properly listen to the music. I had to increase the sensitivity from what they originally came as. It took a lot of trial and error to find a good level.
 
 ## Software
 
