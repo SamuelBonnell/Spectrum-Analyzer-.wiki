@@ -23,10 +23,3 @@ This project was created for ECE 287- Embedded Systems Design. This project uses
 ![LED Lights](https://github.com/SamuelBonnell/Spectrum-Analyzer-/blob/master/Images/IMG_8792.JPG)
 
 >This is the setup of the lights. The first AVR PIC High Sensitivity Sound Detection Module controls the row of red lights, the second AVR PIC High Sensitivity Sound Detection Module controls the row of green lights, and the SW-420 Vibration Sensor controls the yellow lights. This is being controlled by the Arduino Uno to react to the music. 
-
-
-
-## Demo
-> This is a demo of my embedded system. The video contains both chips working, the Arduino Uno, and the LED lights. It displays the LED lights reacting to a song. It varies as the song varies. This demo only has one song in it, but it reacts differently to different songs.
-
-[Embedded Systems Demo](https://youtu.be/nsAv0pmLJUM)
