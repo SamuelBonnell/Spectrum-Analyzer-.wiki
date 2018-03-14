@@ -20,4 +20,4 @@ This project was created for ECE 287- Embedded Systems Design. This project uses
 
 
 ## Demo
-https://youtu.be/nsAv0pmLJUM
+[Demo](https://youtu.be/nsAv0pmLJUM)
