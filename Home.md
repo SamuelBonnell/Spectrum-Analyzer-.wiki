@@ -1,7 +1,8 @@
 Welcome to the Spectrum-Analyzer- wiki!
+## Project
 This project was created for ECE 287- Embedded Systems Design. This project uses the Arduino Uno along with two chips in order to listen to music and then display the analytics using LED lights. This was created for the midterm project. The final project will build of the implementation for these chips in order to create a larger and more technical embedded system.
 
-## Project
+## The Embedded System
 > This is what the entire embedded system looks like. It includes the LED lights, the SW-420 Vibration Sensor, the AVR PIC High Sensitivity Sound Detection Module, and the Arduino Uno.
 
 
