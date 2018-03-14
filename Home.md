@@ -20,5 +20,6 @@ This project was created for ECE 287- Embedded Systems Design. This project uses
 
 
 ## Demo
-> This is a demo of my embedded system. The video contains both chips working, the Arduino Uno, and the LED lights. It displays the LED lights reacting to a song. It varies as the song varies. This demo only has one song in it, but it reacts differently to different songs
+> This is a demo of my embedded system. The video contains both chips working, the Arduino Uno, and the LED lights. It displays the LED lights reacting to a song. It varies as the song varies. This demo only has one song in it, but it reacts differently to different songs.
+
 [Embedded Systems Demo](https://youtu.be/nsAv0pmLJUM)
