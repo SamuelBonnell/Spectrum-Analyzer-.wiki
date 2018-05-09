@@ -21,4 +21,6 @@
 * 220 ohm resistors
 * 3 breadboards
 * LED lights
-
+* Glass Tubes (new)
+* Base for system (new)
+# New Additions
