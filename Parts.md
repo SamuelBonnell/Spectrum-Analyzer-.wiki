@@ -26,8 +26,13 @@
 
 # New Additions
 ## Raspberry Pi DC Brushless Cooling Fan
+
+![Fan](https://github.com/SamuelBonnell/Spectrum-Analyzer-/blob/master/Images/a44d9aac-0d93-4404-a8ff-63b4bed75db7.jpg)
+
 > These fans are not PWM fans, so they only have on and off, they do not have varying speeds. I originally wanted speed controlled fans, but they never came in the mail so I had to settle with these as a last option. They are not very strong, but demonstrate how they could be used if I had the fans I originally wanted. They only connect to ground and an digital output pin so they are simple to use. They are controlled by the vibration sensor.
 
 ##KY-008 Laser Dot Diode
+
 ![Laser](https://github.com/SamuelBonnell/Spectrum-Analyzer-/blob/master/Images/img_9415_1.jpg)
+
 > Since there were complications to the fans I included these to add to the embedded system. They interact with the one of the microphone chips. They have three pins in order to control them. -----Edit------
