@@ -7,3 +7,7 @@ This is a demo of my embedded system. The video contains both chips working, the
 ## Final
 
 [Final Demo 1](https://youtu.be/jSXWHsZdLfQ)
+
+[Final Demo 2](https://youtu.be/dz4PhGZ4AqY)
+
+[Final Demo 3](https://youtu.be/__Hn3MdUArQ)
