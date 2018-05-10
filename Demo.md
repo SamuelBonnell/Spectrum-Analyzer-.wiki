@@ -5,3 +5,5 @@ This is a demo of my embedded system. The video contains both chips working, the
 [Embedded Systems Demo](https://youtu.be/nsAv0pmLJUM)
 
 ## Final
+
+[Final Demo 1](https://youtu.be/jSXWHsZdLfQ)
