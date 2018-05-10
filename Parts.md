@@ -35,4 +35,4 @@
 
 ![Laser](https://github.com/SamuelBonnell/Spectrum-Analyzer-/blob/master/Images/img_9415_1.jpg)
 
-> Since there were complications to the fans I included these to add to the embedded system. They interact with the one of the microphone chips. They have three pins in order to control them. -----Edit------
+> Since there were complications to the fans I included these to add to the embedded system. They interact with the one of the microphone chips. They have three pins in order to control them, but only two are needed. One for the ground and the other takes a digital output pin in order to turn on and off. Fairly powerful laser emitted for being so small
