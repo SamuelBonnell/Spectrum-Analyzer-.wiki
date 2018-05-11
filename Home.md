@@ -19,10 +19,10 @@ This project was created for ECE 287- Embedded Systems Design. This project uses
 
 >This is the setup of the lights. These are controlled by one of the sound detected modules. The lights start on the outside and work in when sounds are detected.
 
-![Lasers] (https://github.com/SamuelBonnell/Spectrum-Analyzer-/blob/master/Images/laser.JPG)
+![Laser](https://github.com/SamuelBonnell/Spectrum-Analyzer-/blob/master/Images/laser.JPG)
 
 > These are the lasers that I used to connect to one of the AVR PIC modules. There are a total of five and just simply connect to ground and a digital out pin.
 
-![Fans] (https://github.com/SamuelBonnell/Spectrum-Analyzer-/blob/master/Images/fan.JPG\\)
+![Fans](https://github.com/SamuelBonnell/Spectrum-Analyzer-/blob/master/Images/fan.JPG\\)
 
 > These are the fans that connect to the vibration module. They activate depending on the level of vibration that is coming from the subwoofer.
